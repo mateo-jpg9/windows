@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "7ZaCSqewEmA=",
+  "success": true,
+  "projectFilePath": "/home/mateo/WUC/WUC.csproj",
+  "expectedPackageFiles": [
+    "/home/mateo/.nuget/packages/microsoft.windowsdesktop.app.ref/10.0.16/microsoft.windowsdesktop.app.ref.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}

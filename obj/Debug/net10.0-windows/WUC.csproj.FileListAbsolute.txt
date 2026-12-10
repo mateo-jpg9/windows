@@ -1,0 +1,14 @@
+/home/mateo/WUC/bin/Debug/net10.0-windows/WUC
+/home/mateo/WUC/bin/Debug/net10.0-windows/WUC.deps.json
+/home/mateo/WUC/bin/Debug/net10.0-windows/WUC.runtimeconfig.json
+/home/mateo/WUC/bin/Debug/net10.0-windows/WUC.dll
+/home/mateo/WUC/bin/Debug/net10.0-windows/WUC.pdb
+/home/mateo/WUC/obj/Debug/net10.0-windows/WUC.GeneratedMSBuildEditorConfig.editorconfig
+/home/mateo/WUC/obj/Debug/net10.0-windows/WUC.AssemblyInfoInputs.cache
+/home/mateo/WUC/obj/Debug/net10.0-windows/WUC.AssemblyInfo.cs
+/home/mateo/WUC/obj/Debug/net10.0-windows/WUC.csproj.CoreCompileInputs.cache
+/home/mateo/WUC/obj/Debug/net10.0-windows/WUC.dll
+/home/mateo/WUC/obj/Debug/net10.0-windows/refint/WUC.dll
+/home/mateo/WUC/obj/Debug/net10.0-windows/WUC.pdb
+/home/mateo/WUC/obj/Debug/net10.0-windows/WUC.genruntimeconfig.cache
+/home/mateo/WUC/obj/Debug/net10.0-windows/ref/WUC.dll
